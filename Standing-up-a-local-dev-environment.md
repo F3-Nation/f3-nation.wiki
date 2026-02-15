@@ -22,13 +22,17 @@ In order to properly develop for the repo, you'll need to develop against Linux,
 
 1. Open PowerShell as an admin and run the following command to enable the WSL features and download an Ubuntu (a version of Linux) 'distro' (your virtual Linux environment). It will ask you for a default username and password. Don't forget those.
 
-`wsl --install`
+```bash
+wsl --install
+```
 
 <img width="713" height="225" alt="image" src="https://github.com/user-attachments/assets/7597a8aa-214e-4b8d-b701-cdf8b0a5be2c" />
 
 2. Run the command below to check that it's installed correctly. You should see Name = `Ubuntu` and Version = `2`. Version 2 means you have WSL2. This is important you're on WSL2.
 
-`wsl.exe --list --verbose`
+```bash
+wsl.exe --list --verbose
+```
 
 <img width="464" height="56" alt="image" src="https://github.com/user-attachments/assets/ef199882-f2ec-4596-ad0f-e025cf847b41" />
 
@@ -52,13 +56,42 @@ _You'll need git. Based on testing, git comes pre-installed with Ubuntu. If not,
 1. Clone the mono repo
     - A lot of our apps are in this one repo.
 
-`git clone https://github.com/F3-Nation/f3-nation.git`
+```bash
+git clone https://github.com/F3-Nation/f3-nation.git
+```
 
 2. Change directory to get into the repo folder
 
-`cd f3-nation`
+```bash
+cd f3-nation
+```
 
-3. Open VS Code
+3. Install Node. The app is currently build on Node 20.19.0.
 
-`code .`
+```bash
+curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+source ~/.nvm/nvm.sh
+nvm install 20.19.0
+nvm use 20.19.0
+```
 
+4. Install PNPM (our package manager). You can ignore warnings about newer npm versions being available.
+
+```bash
+npm install -g pnpm
+```
+
+5. Install project dependencies
+
+```bash
+pnpm install
+```
+
+6. Create an empty .env file. This holds all the variables that the apps need to be able to run locally.
+
+
+7.Open VS Code
+
+```bash
+code .
+```
