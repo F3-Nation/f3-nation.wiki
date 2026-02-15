@@ -89,6 +89,9 @@ pnpm install
 
 6. Create an empty .env file. This holds all the variables that the apps need to be able to run locally.
 
+```bash
+touch .env
+```
 
 7.Open VS Code
 
