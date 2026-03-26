@@ -55,7 +55,22 @@ graph LR
 After production deployment:
 
 1. **Commit merge `prod` → `staging`** (no PR)
+```bash
+git fetch origin
+git switch staging
+git pull
+git merge origin/main
+git push origin staging
+```
+
 2. **Commit merge `staging` → `dev`** (no PR)
+```bash
+git fetch origin
+git switch dev
+git pull
+git merge origin/staging
+git push origin dev
+```
 
 This ensures all release metadata and hotfixes are fully synced downstream.
 
