@@ -1,7 +1,7 @@
 This is Tackle trying to make a list so it's not rattling around in his brain making him crazy.
 
 ```mermaid
-flowchart LR
+flowchart TB
     AdminToApp["Admin to own app"]
     LocalDev["Local dev setup"]
     OneOffEvents["One off events"]
