@@ -12,7 +12,7 @@ flowchart TB
     Homepage[Homepage]
     Dependencies["Dependencies\nDependabot"]
 
-    AdminToApp --> OneOffEvents
+    AdminToApp --> LocalDev
     LocalDev --> OneOffEvents
     LocalDev --> Homepage
     LocalDev --> ReleasePlease
