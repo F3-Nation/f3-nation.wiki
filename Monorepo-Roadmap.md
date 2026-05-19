@@ -4,6 +4,7 @@ This is Tackle trying to make a list so it's not rattling around in his brain ma
 flowchart TB
     AdminToApp["Admin to own app"]
     LocalDev["Local dev setup"]
+    SlackApis["Slack APIs"]
     OneOffEvents["One off events"]
     ReleasePlease["Release Automation"]
     AuthSso["Map/API on Auth"]
