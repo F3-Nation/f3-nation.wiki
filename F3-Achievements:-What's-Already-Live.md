@@ -1,10 +1,3 @@
-
-# F3 Achievements: What's Already Live
-
-Nov 23, 2026 · @John
-
-## Summary
-
 Achievements are already live in production in the F3 Nation Slack bot. Twelve nation-wide achievements, based on the old WeaselBot list, are awarded automatically every day to members of every region. Only pilot regions can see the settings screen and turn on announcements, so most regions never see the awards.
 
 This page summarizes what I found in the public code and the public de-identified copy of the production database. The goal is to confirm my understanding before I offer to build on it. Corrections are welcome.
